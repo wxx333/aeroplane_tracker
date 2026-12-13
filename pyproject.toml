@@ -1,0 +1,32 @@
+[project]
+name = "aeroplane-tracker"
+version = "1.0.0"
+description = "Курсовая работа: самолеты в воздушном пространстве выбранных стран"
+readme = "README.md"
+requires-python = ">=3.10,<4.0"
+dependencies = [
+    "requests (>=2.32,<3.0)",
+    "psycopg2-binary (>=2.9,<3.0)",
+    "python-dotenv (>=1.0,<2.0)",
+]
+
+[tool.poetry]
+package-mode = false
+
+[tool.poetry.group.dev.dependencies]
+pytest = ">=8.0"
+flake8 = ">=7.0"
+mypy = ">=1.10"
+types-requests = ">=2.32"
+types-psycopg2 = ">=2.9"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.mypy]
+disallow_untyped_defs = true
+
+[build-system]
+requires = ["poetry-core>=2.0.0"]
+build-backend = "poetry.core.masonry.api"
